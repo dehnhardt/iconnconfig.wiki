@@ -7,10 +7,10 @@ This is my approach to provide a tool for Linux and - as it is written with the 
 _If someone is willing to test and make some modifications for Mac and Windows: Help is welcome._
 
 ### Device Detection
-![device detection](https://github.com/dehnhardt/wikis/blob/master/iconnconfig/pictures/DeviceDetection.png)
+![device detection](https://github.com/dehnhardt/wikis/blob/master/mioconfig/pictures/DeviceDetection.png)
 ### General Settings
-![general settings](https://github.com/dehnhardt/wikis/blob/master/iconnconfig/pictures/GeneralSettings.png)
+![general settings](https://github.com/dehnhardt/wikis/blob/master/mioconfig/pictures/GeneralSettings.png)
 ### Network Settings
-![network settings](https://github.com/dehnhardt/wikis/blob/master/iconnconfig/pictures/NetworkSettings.png)
+![network settings](https://github.com/dehnhardt/wikis/blob/master/mioconfig/pictures/NetworkSettings.png)
 ### Port Routings
-![port routing](https://github.com/dehnhardt/wikis/blob/master/iconnconfig/pictures/PortRouting.png)
+![port routing](https://github.com/dehnhardt/wikis/blob/master/mioconfig/pictures/PortRouting.png)
