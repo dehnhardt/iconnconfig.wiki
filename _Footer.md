@@ -1,1 +1,1 @@
-iConnConfig Utitlity v0.1-beta
+iConnConfig Utitlity v0.2-beta
