@@ -14,3 +14,5 @@ _If someone is willing to test and make some modifications for Mac and Windows: 
 ![network settings](https://github.com/dehnhardt/wikis/blob/master/mioconfig/pictures/NetworkSettings.png)
 ### Port Routings
 ![port routing](https://github.com/dehnhardt/wikis/blob/master/mioconfig/pictures/PortRouting.png)
+### Port Filter
+![port filter](https://github.com/dehnhardt/wikis/blob/master/mioconfig/pictures/Portfilter.png)
