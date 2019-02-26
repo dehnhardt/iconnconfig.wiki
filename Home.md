@@ -6,15 +6,19 @@ This is my approach to provide a tool for Linux and - as it is written with the 
 
 _If someone is willing to test and make some modifications for Mac and Windows: Help is welcome._
 
+Currently MIDI configuration is feature complete. 
+
 ### Device Detection
 ![device detection](https://github.com/dehnhardt/wikis/blob/master/mioconfig/pictures/DeviceDetection.png)
 ### General Settings
 ![general settings](https://github.com/dehnhardt/wikis/blob/master/mioconfig/pictures/GeneralSettings.png)
 ### Network Settings
 ![network settings](https://github.com/dehnhardt/wikis/blob/master/mioconfig/pictures/NetworkSettings.png)
-### Port Routings
-![port routing](https://github.com/dehnhardt/wikis/blob/master/mioconfig/pictures/PortRouting.png)
-### Port Filter
-![port filter](https://github.com/dehnhardt/wikis/blob/master/mioconfig/pictures/Portfilter.png)
 ### Port Settings
 ![port settings](https://github.com/dehnhardt/wikis/blob/master/mioconfig/pictures/PortSettings.png)
+### Port Routings
+![port routing](https://github.com/dehnhardt/wikis/blob/master/mioconfig/pictures/PortRoutingSettings.png)
+### Port Filter
+![port filter](https://github.com/dehnhardt/wikis/blob/master/mioconfig/pictures/PortFilterSettings.png)
+### Port Remapping
+![port remaps](https://github.com/dehnhardt/wikis/blob/master/mioconfig/pictures/PortRemapSettings.png)
