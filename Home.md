@@ -6,8 +6,7 @@ This is my approach to provide a tool for Linux and - as it is written with the 
 
 _If someone is willing to test and make some modifications for Mac and Windows: Help is welcome._
 
-Currently MIDI configuration is feature complete. 
-
+## MIDI configuration
 ### Device Detection
 ![device detection](https://github.com/dehnhardt/wikis/blob/master/mioconfig/pictures/DeviceDetection.png)
 ### General Settings
@@ -22,3 +21,9 @@ Currently MIDI configuration is feature complete.
 ![port filter](https://github.com/dehnhardt/wikis/blob/master/mioconfig/pictures/PortFilterSettings.png)
 ### Port Remapping
 ![port remaps](https://github.com/dehnhardt/wikis/blob/master/mioconfig/pictures/PortRemapSettings.png)
+
+## Audio Configuration
+### Global Audio Configuration
+![global audio parameters](https://github.com/dehnhardt/wikis/blob/master/mioconfig/pictures/GlobalAudioParm.png)
+### Audio Port Parameters
+![audio port parameters](https://github.com/dehnhardt/wikis/blob/master/mioconfig/pictures/AudioPortParm.png)
