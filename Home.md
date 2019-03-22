@@ -27,3 +27,5 @@ _If someone is willing to test and make some modifications for Mac and Windows: 
 ![global audio parameters](https://github.com/dehnhardt/wikis/blob/master/mioconfig/pictures/GlobalAudioParm.png)
 ### Audio Port Parameters
 ![audio port parameters](https://github.com/dehnhardt/wikis/blob/master/mioconfig/pictures/AudioPortParm.png)
+### Audio Mixing 
+![audio mixing](https://github.com/dehnhardt/wikis/blob/master/mioconfig/pictures/AudioMixing.png)
