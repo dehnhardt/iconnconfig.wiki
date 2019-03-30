@@ -6,7 +6,7 @@ This is my approach to provide a tool for Linux and - as it is written with the 
 
 _If someone is willing to test and make some modifications for Mac and Windows: Help is welcome._
 
-## Genral
+## General
 All configuration changes are send to the device shortly after changing something (mostly with a delay of one second) and changes the devices configuration immediately. However these changes are not persistent when you switch the device off and on again. You have to store the changes with the 
 'Store to device' ![store to device](https://github.com/dehnhardt/wikis/blob/master/mioconfig/pictures/StoreToDevice.png)  button. 
 
