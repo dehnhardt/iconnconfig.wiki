@@ -29,7 +29,7 @@ All configuration changes are send to the device shortly after changing somethin
 ## Audio Configuration
 ### Global Audio Configuration
 ![global audio parameters](https://github.com/dehnhardt/wikis/blob/master/mioconfig/pictures/GlobalAudioParm.png)
-### Audio Port Parameters
+### USB Audio Port Settings
 ![audio port parameters](https://github.com/dehnhardt/wikis/blob/master/mioconfig/pictures/AudioPortParm.png)
-### Audio Port Settings 
+### Analog Audio Port Settings 
 ![audio mixing](https://github.com/dehnhardt/wikis/blob/master/mioconfig/pictures/AudioMixing.png)
