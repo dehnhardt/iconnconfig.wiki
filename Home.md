@@ -30,6 +30,10 @@ All configuration changes are send to the device shortly after changing somethin
 ### Global Audio Configuration
 ![global audio parameters](https://github.com/dehnhardt/wikis/blob/master/mioconfig/pictures/GlobalAudioParm.png)
 ### USB Audio Port Settings
-![audio port parameters](https://github.com/dehnhardt/wikis/blob/master/mioconfig/pictures/AudioPortParm.png)
+![audio port parameters](https://github.com/dehnhardt/wikis/blob/master/mioconfig/pictures/USBAudioPortParm.png)
 ### Analog Audio Port Settings 
-![audio mixing](https://github.com/dehnhardt/wikis/blob/master/mioconfig/pictures/AudioMixing.png)
+![audio mixing](https://github.com/dehnhardt/wikis/blob/master/mioconfig/pictures/USBAudioPortParm.png)
+### Audio Mixer
+![audio mixing](https://github.com/dehnhardt/wikis/blob/master/mioconfig/pictures/AudioMixer.png)
+### Audio Routing
+![audio mixing](https://github.com/dehnhardt/wikis/blob/master/mioconfig/pictures/AudioRouter.png)
