@@ -32,7 +32,9 @@ All configuration changes are send to the device shortly after changing somethin
 ### USB Audio Port Settings
 ![audio port parameters](https://github.com/dehnhardt/wikis/blob/master/mioconfig/pictures/USBAudioPortParm.png)
 ### Analog Audio Port Settings 
-![audio mixing](https://github.com/dehnhardt/wikis/blob/master/mioconfig/pictures/USBAudioPortParm.png)
+![audio mixing](https://github.com/dehnhardt/wikis/blob/master/mioconfig/pictures/AnalogAudioPortParm.png)
+
+## Audio Mixing and Routing
 ### Audio Mixer
 ![audio mixing](https://github.com/dehnhardt/wikis/blob/master/mioconfig/pictures/AudioMixer.png)
 ### Audio Routing
